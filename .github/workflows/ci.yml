@@ -186,7 +186,7 @@ jobs:
           name: build-output
           path: dist/
 
-      - uses: treosh/lighthouse-ci-action@v12
+      - uses: treosh/lighthouse-ci-action@v13
         id: lhci
         with:
           configPath: lighthouserc.cjs
